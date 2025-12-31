@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plaquiste Codognan | Placo, Isolation RGE | ATI BAT</title>
+    <meta name="description" content="Plaquiste professionnel à Codognan. Pose placo BA13, isolation RGE, faux plafonds. Qualibat certifié. Devis gratuit 06 13 70 38 10">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50" id="navbar">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex flex-col"><span class="text-2xl font-bold text-primary">ATI BAT</span><span class="text-xs text-gray-500">Jonathan - Plaquiste</span></a>
+                <div class="hidden lg:flex items-center gap-6">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                    <a href="placo-cloisons.html" class="nav-link">Placo</a>
+                    <a href="isolation.html" class="nav-link">Isolation</a>
+                    <a href="faux-plafonds.html" class="nav-link">Plafonds</a>
+                    <a href="agencement.html" class="nav-link">Agencement</a>
+                    <a href="contact.html" class="btn btn-primary">Contact</a>
+                </div>
+                <a href="tel:0613703810" class="hidden md:inline-flex items-center px-4 py-2 border-2 border-accent text-accent font-bold rounded-lg"><i class="fas fa-phone-alt mr-2"></i>06 13 70 38 10</a>
+                <div class="lg:hidden"><a href="tel:0613703810" class="text-accent text-xl mr-4"><i class="fas fa-phone"></i></a><button id="mobile-menu-button" class="p-2"><i class="fas fa-bars text-2xl"></i></button></div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="lg:hidden hidden bg-white border-t absolute w-full left-0 shadow-xl px-4 py-4">
+            <a href="index.html" class="block py-3">Accueil</a>
+            <a href="placo-cloisons.html" class="block py-3">Placo</a>
+            <a href="isolation.html" class="block py-3">Isolation</a>
+            <a href="contact.html" class="block py-3 bg-primary text-white text-center rounded mt-4">Contact</a>
+        </div>
+    </nav>
+    <section class="pt-32 pb-24 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <span class="text-accent font-bold uppercase mb-2 block">Intervention Codognan</span>
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-6">Plaquiste à <span class="text-accent">Codognan</span></h1>
+            <p class="text-xl text-green-100 mb-8 max-w-2xl">Basé à Uchaud, j'interviens rapidement sur Codognan. Placo, isolation RGE, faux plafonds, agencement professionnel.</p>
+            <a href="tel:0613703810" class="btn btn-accent shadow-lg"><i class="fas fa-phone mr-2"></i>06 13 70 38 10</a>
+        </div>
+    </section>
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-8">Nos Services à Codognan</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <a href="placo-cloisons.html" class="p-6 bg-gray-50 rounded-2xl hover:shadow-xl"><h3 class="font-bold mb-2">Placo & Cloisons</h3><p class="text-primary font-bold">dès 17€/m²</p></a>
+                <a href="isolation.html" class="p-6 bg-gray-50 rounded-2xl hover:shadow-xl"><h3 class="font-bold mb-2">Isolation RGE</h3><p class="text-green-600 font-bold">Aides disponibles</p></a>
+                <a href="faux-plafonds.html" class="p-6 bg-gray-50 rounded-2xl hover:shadow-xl"><h3 class="font-bold mb-2">Faux Plafonds</h3><p class="text-blue-600 font-bold">dès 29€/m²</p></a>
+                <a href="agencement.html" class="p-6 bg-gray-50 rounded-2xl hover:shadow-xl border-2 border-accent"><h3 class="font-bold mb-2">Agencement Pro</h3><p class="text-accent font-bold">Spécialité</p></a>
+            </div>
+        </div>
+    </section>
+    <section class="py-16 bg-primary text-white text-center">
+        <h2 class="text-3xl font-bold mb-4">Un Projet à Codognan ?</h2>
+        <p class="text-green-100 mb-8">Contactez-nous pour un devis gratuit.</p>
+        <a href="tel:0613703810" class="btn btn-accent text-lg"><i class="fas fa-phone mr-2"></i>06 13 70 38 10</a>
+    </section>
+    <footer class="footer-dark text-white py-8 text-center">
+        <h3 class="text-xl font-bold mb-2">ATI BAT Agencement</h3>
+        <p class="text-green-200 text-sm">© 2025 ATI BAT Agencement - SARL. Qualibat • RGE • FFB</p>
+    </footer>
+    <div class="madison-widget">
+        <button onclick="toggleIzatis()" class="madison-button"><i class="fas fa-comment-dots"></i></button>
+        <div id="izatisChat" class="madison-chat">
+            <div class="bg-primary text-white p-4"><p class="font-bold">Izatis - Assistant ATI BAT</p></div>
+            <div id="izatisMessages" class="flex-1 p-4 overflow-y-auto bg-gray-50"></div>
+            <div class="p-4 bg-white border-t flex gap-2">
+                <input type="text" id="izatisInput" placeholder="Une question ?" class="flex-1 border rounded-full px-4 py-2 text-sm outline-none">
+                <button onclick="sendMessage()" class="bg-primary text-white w-10 h-10 rounded-full"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+    <script src="atibat.js"></script>
+</body>
+</html>

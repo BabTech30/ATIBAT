@@ -1,0 +1,18 @@
+# ATI BAT Agencement - robots.txt
+# Plaquiste Uchaud, Nîmes, Lunel - Gard
+
+User-agent: *
+Allow: /
+
+# Fichiers techniques
+Disallow: /confirmation.html
+
+# Sitemap
+Sitemap: https://www.atibat-agencement.fr/sitemap.xml
+
+# Contact
+# ATI BAT Agencement
+# Jonathan Caillet
+# Tél: 06 13 70 38 10
+# Email: babferrer@icloud.com
+# Adresse: Rue des Perdrix, 30620 Uchaud
